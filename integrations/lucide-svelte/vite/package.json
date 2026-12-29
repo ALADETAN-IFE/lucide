@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "build": "node init && vite build",
+    "build": "vite build",
     "typecheck": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json",
     "test:browser": "vitest run",
     "check": "pnpm build && pnpm typecheck && pnpm test:browser"
